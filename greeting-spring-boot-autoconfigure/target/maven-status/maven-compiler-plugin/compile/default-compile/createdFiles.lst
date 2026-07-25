@@ -1,0 +1,4 @@
+io\github\shenbingwen\autoconfigure\GreetingAutoConfiguration.class
+io\github\shenbingwen\GreetingService.class
+io\github\shenbingwen\GreetingProperties.class
+META-INF\spring-configuration-metadata.json
